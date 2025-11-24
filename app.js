@@ -33,4 +33,5 @@ app.get('/table' , (req,res) => {
     res.render('table', {customers})
 })
 
+const PORT = process.env.PORT || 3002;
 app.listen(3002 , () => console.log('server running'));
